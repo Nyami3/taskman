@@ -1,0 +1,75 @@
+/* Global Styles */
+*, *::before, *::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.1rem;
+  background-color: #f5f5f5;
+}
+
+/* Main Container */
+#mainContainer {
+  box-shadow: 0 0.3rem 0.5rem #ccc;
+  min-height: 100vh;
+}
+
+/* Header */
+.text-center.rounded-top.bg-primary.text-light.mb-2 {
+  border-radius: 0.5rem 0.5rem 0 0 !important;
+  padding: 1.5rem 0;
+}
+
+/* Table Container */
+#innerList {
+  margin-top: 2rem;
+}
+
+#table {
+  box-shadow: 0 0.2rem 0.2rem lightgrey;
+}
+
+/* Error Message */
+.errorAlert {
+  position: fixed;
+  top: 1rem;
+  left: 50%;
+  width: 40%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: all 0.4s;
+}
+
+.errorAlert.show {
+  opacity: 1;
+}
+
+/* Icons */
+.fa-times, .fa-pencil-square-o {
+  opacity: 0.8;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.fa-times:hover {
+  opacity: 1;
+  color: red;
+}
+
+.fa-pencil-square-o:hover {
+  opacity: 1;
+  color: orangered;
+}
+
+/* Footer */
+.pt-5.bg-light.text-center.text-dark {
+  padding-top: 1.5rem !important;
+  background-color: #f5f5f5 !important;
+  color: #333 !important;
+  border-radius: 0 0 0.5rem 0.5rem;
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link href="font-awesome.min.css" rel="stylesheet">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="alert" role="alert" class="alert text-center alert-danger errorAlert"></div>
+  <div id="mainContainer" class="container-fluid pb-2 bg-light p-0">
+    <div class="text-center rounded-top bg-primary text-light mb-2">
+      <h1 class="pb-1">Task Manager</h1>
+    </div>
+    <div class="mx-3 px-3" id="table-form">
+      <div class="pb-4 border-bottom border-secondary" id="formContainer">
+        <form id="form">
+          <div class="form-group">
+            <label for="nameInner">New task:</label>
+            <input type="text" class="form-control" id="nameInner" placeholder="Enter task">
+          </div>
+          <div class="form-group">
+            <label for="expDate">Date:</label>
+            <input type="date" id="expDate">
+            <label for="expTime">Time:</label>
+            <input type="time" name="usr_time" id="expTime" value="00:00">
+          </div>
+          <input type="submit" class="btn btn-success" id="addTask" value="Add task!">
+          <input style="display:none;" type="submit" class="btn btn-primary" id="renameTask" value="Rename task!">
+          <input style="display:none;" type="submit" class="btn btn-warning" id="cancelRename" value="Cancel">
+        </form>
+      </div>
+      <div id="innerList" class="mx-5 mt-5 pt-2">
+        <table class="table border table-bordered" id="table">
+          <thead>
+            <tr id="headRow" class="row table-info border border-primary text-center text-light">
+              <th class="bg-info col-md-1">#</th>
+              <th class="bg-info col-md-2">Time left</th>
+              <th class="bg-info col-md-6">Task</th>
+              <th class="bg-info col-md-2">Expire Date</th>
+              <th class="bg-info col-md-1">Edit</th>
+            </tr>
+          </thead>
+          <tbody class="text-center" id="cont"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="pt-5 bg-light text-center text-dark">
+      Agapito Batumbakal
+    </div>
+  </div>
+  <script src="jquery.min.js"></script>
+  <script src="popper.min.js"></script>
+  <script src="bootstrap.min.js"></script>
+  <script src="Storage.js"></script>
+  <script src="UI.js"></script>
+  <script src="Data.js"></script>
+  <script src="App.js"></script>
+</body>
+</html>
